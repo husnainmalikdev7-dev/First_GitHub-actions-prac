@@ -1,0 +1,12 @@
+name: Husnain
+
+on:
+  push:
+      branches: [ main ]
+      
+    jobs:
+      demo:
+        runs-on: ubuntu-latest
+        steos:
+          -  name: Greetings
+             run: echo "Hello from me"
